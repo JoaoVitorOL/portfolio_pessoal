@@ -68,12 +68,6 @@
   margin-top: 1%;
 }
 
-.sobremim-conteudo p mark {
-  background-color:var(--hover-color);
-  color: var(--text-color);
-}
-
-
 .sobremim-conteudo-gif{
     width: 30%;      
     height: auto;
