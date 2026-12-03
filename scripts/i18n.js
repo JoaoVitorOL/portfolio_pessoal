@@ -15,6 +15,8 @@ export function setLanguage(lang) {
       el.innerHTML = dict[key];
     }
   });
+
+  document.dispatchEvent(new CustomEvent("portfolio-language-change", { detail: { lang } }));
 }
 
 export function applySavedLanguage() {
