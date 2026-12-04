@@ -1,7 +1,6 @@
 
-import { setLanguage } from "./i18n.js";
 import { applySavedLanguage } from "./i18n.js";
-import { inicializarPaginacaoProjetos } from "./projects-pagination.js";
+import { inicializarConteudoDinamico } from "./page-content.js";
 
 
 const pageCache = {};
@@ -18,7 +17,7 @@ function carregarPagina(caminhoPagina) {
            paginaAtual = caminhoPagina;
        
            applySavedLanguage();
-           inicializarPaginacaoProjetos();
+           inicializarConteudoDinamico();
 
        
            window.scrollTo({ top: 0, behavior: "smooth" });
@@ -47,7 +46,7 @@ function carregarPagina(caminhoPagina) {
            paginaAtual = caminhoPagina;
 
            applySavedLanguage();
-           inicializarPaginacaoProjetos();
+           inicializarConteudoDinamico();
        
 
            window.scrollTo({ top: 0, behavior: "smooth" });

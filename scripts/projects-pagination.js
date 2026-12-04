@@ -1,17 +1,11 @@
 const PAGE_SIZE = 3;
 let activeObserver;
-let activeLanguageHandler;
 
 export function inicializarPaginacaoProjetos() {
   if (activeObserver) {
     activeObserver.disconnect();
     activeObserver = undefined;
   }
-  if (activeLanguageHandler) {
-    document.removeEventListener("portfolio-language-change", activeLanguageHandler);
-    activeLanguageHandler = undefined;
-  }
-
   const container = document.getElementById("videos-container");
   const pagination = document.getElementById("videos-paginacao");
   if (!container || !pagination) return;
@@ -114,7 +108,5 @@ export function inicializarPaginacaoProjetos() {
     renderPagination();
   }
 
-  activeLanguageHandler = renderPagination;
-  document.addEventListener("portfolio-language-change", activeLanguageHandler);
   showPage(1);
 }
