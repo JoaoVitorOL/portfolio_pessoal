@@ -83,7 +83,7 @@ export const en = {
   "contatos.titulo": "My Contacts",
   "contatos.telefone": "Phone",
   "contatos.link": "Click here",
-  "contatos.aviso": " ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤInterested in calling me? You can be sure I'd be willing to work with you !", /* Added spaces to align text to the right, don't fucking remove it */
+  "contatos.aviso": "Interested in calling me? You can be sure I'd be willing to work with you !", /* Added spaces to align text to the right, don't fucking remove it */
 
 
 
